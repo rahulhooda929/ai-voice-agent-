@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Cosmic Coffee Barista",
+  "description": "A voice-powered AI barista that takes your coffee order in real-time using Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
